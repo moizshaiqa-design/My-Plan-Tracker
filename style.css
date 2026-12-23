@@ -1,0 +1,91 @@
+
+/* Main background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #fff7fb,
+        #fceaf3,
+        #fff5f9
+    );
+    color: #593b4b;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #a83d70 !important;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: #ffffff;
+    border: 1px solid #f5d1e2;
+    padding: 18px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(180, 80, 130, 0.08);
+}
+
+/* Buttons */
+.stButton > button {
+    background: #e88ab5;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 9px 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background: #cf6396;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Input fields */
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"],
+.stDateInput input {
+    border-radius: 10px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #fce4ef;
+}
+
+/* Progress bar */
+.stProgress > div > div > div {
+    background-color: #e88ab5;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab"] {
+    color: #a83d70;
+}
+
+/* Dividers */
+hr {
+    border-color: #f4c8dc;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+}
+
+/* Celebration text */
+.celebration {
+    background: #ffe4f0;
+    color: #b83275;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
